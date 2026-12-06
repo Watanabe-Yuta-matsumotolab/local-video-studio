@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: file:; media-src 'self' file:; style-src 'self' 'unsafe-inline'; font-src 'self' file:; script-src 'self'; connect-src 'none'">
+<title>Local Video Studio</title>
+<link rel="stylesheet" href="../node_modules/@fontsource/ibm-plex-sans-jp/400.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/ibm-plex-sans-jp/500.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/ibm-plex-sans-jp/600.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/ibm-plex-sans-jp/700.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/ibm-plex-mono/400.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/ibm-plex-mono/500.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/ibm-plex-mono/600.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="header"></header>
+  <div id="body">
+    <nav id="rail" aria-label="パネル"></nav>
+    <div id="main">
+      <div id="upper">
+        <aside id="left"></aside>
+        <section id="center"></section>
+        <aside id="right"></aside>
+      </div>
+      <div id="timeline"></div>
+    </div>
+  </div>
+</div>
+<div id="overlays"></div>
+<div id="toasts" aria-live="polite"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

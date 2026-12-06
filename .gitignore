@@ -1,0 +1,29 @@
+# 公開するものだけを列挙する（許可リスト方式）。
+# projects/（録画・台本・書き出した動画）、training/（学習データ）、docs/（調査メモ）、
+# characters/ の立ち絵素材、sounds/ の音声ファイル、test-media/ は公開しない。
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+
+!/local-video-studio/
+/local-video-studio/node_modules/
+/local-video-studio/test-media/
+/local-video-studio/scripts/shots/
+
+!/.claude/
+/.claude/*
+!/.claude/skills/
+/.claude/skills/*
+!/.claude/skills/yukkuri-*/
+
+!/characters/
+/characters/*
+!/characters/profiles.json
+
+!/sounds/
+/sounds/*
+!/sounds/README.md
+
+__pycache__/
+*.pyc
